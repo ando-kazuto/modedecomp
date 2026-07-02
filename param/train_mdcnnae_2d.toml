@@ -1,0 +1,45 @@
+[param]
+
+########################################
+# General
+########################################
+
+ndim            =      2    # Number of dimensions
+gridfile        = '../grid/grid_2d.dat'
+
+halosize        =      2
+
+vname           = [ 'u',  'v']
+list_qname      = [ 'u',  'v']
+list_cb_lower   = [-0.2, -0.6]
+list_cb_upper   = [ 1.4,  0.6]
+scale_min       =  -2.00
+scale_max       =   2.00
+
+#device_name     = 'cpu'
+device_name     = 'cuda'
+
+precision       = 'single'
+
+opt_method      = 'Adam'
+
+restart         =   false
+#restart         =    true
+
+loglevel        = 'DEBUG'
+#loglevel        = 'INFO'
+
+########################################
+# Specific
+########################################
+
+pod_nmode_use   =       2   # Number of modes to use for reconstruction
+
+nepoch          =    2000   # Number of epoch
+batchsize       =     100   # Batch size
+
+step_sta        =   75125   # Start time step
+step_end        =  200125   # End time step
+step_spc        =     125   # Output interval of time step
+
+dirpath_flowfield = '../flowfield/2d'

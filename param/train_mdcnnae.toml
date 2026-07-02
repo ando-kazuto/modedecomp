@@ -1,0 +1,36 @@
+[param]
+
+########################################
+# General
+########################################
+
+ndim            = 3                   # Number of dimensions
+gridfile        = '../grid/grid.dat'  # Path of grid file
+
+halosize        = 2                   # Halo region size
+
+list_cb_lower   = [-0.2, -0.6, -0.6]  # Lower bound value of colorscale for [u,v,w]
+list_cb_upper   = [ 1.4,  0.6,  0.6]  # Upper bound value of colorscale for [u,v,w]
+
+device_name     = 'cpu'               # Use CPU or GPU
+#device_name     = 'cuda'
+
+restart         =   false             # Initial run (false) or restart run (true)
+
+#loglevel        = 'DEBUG'
+loglevel        = 'INFO'              # Log output level (DEBUG/INFO)
+
+########################################
+# Specific
+########################################
+
+pod_nmode_use   =      2              # Number of modes to be decomposed
+
+nepoch          =   2000              # Number of epochs for training
+batchsize       =    100              # Global batchsize
+
+step_sta        =  30005              # Start time step
+step_end        =  80005              # End time step
+step_spc        =      5              # Output interval of time step
+
+dirpath_flowfield = "../flowfield"    # Directory path of flowfield snapshot data
